@@ -4,7 +4,8 @@
 
 /* Mobile improvements */
 img{max-width:100%;height:auto}
-.banner{height:auto;max-height:none;object-fit:contain}
+.banner{height:auto;max-height:220px;object-fit:contain;background:#0d0d0d}
+@media(max-width:680px){.banner{max-height:115px!important}}
 .menu-toggle{display:none;background:#111;color:#f3d58c;border:1px solid var(--gold);border-radius:5px;font:inherit;font-weight:700;padding:10px 16px;cursor:pointer;margin:10px auto}
 .nav a{padding:8px 4px;min-height:40px;display:inline-flex;align-items:center}
 .news-ticker{min-height:60px}
